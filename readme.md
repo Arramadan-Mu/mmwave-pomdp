@@ -217,7 +217,7 @@ reward_config = {
 - **Matplotlib**: Visualization and plotting
 - **Gymnasium**: RL environment interface
 
-## 📊 Monitoring Training
+##  Monitoring Training
 
 ### TensorBoard Logs
 ```bash
@@ -243,18 +243,6 @@ tensorboard --logdir logs/
 4. **Push** to the branch (`git push origin feature/amazing-feature`)
 5. **Open** a Pull Request
 
-##  Citation
-
-If you use this code in your research, please cite:
-
-```bibtex
-@article{zhang2023reinforcement,
-  title={Reinforcement Learning-Based Joint User Scheduling and Link Configuration in Millimeter-Wave Networks},
-  author={Zhang, Yi and Heath Jr, Robert W},
-  journal={IEEE Transactions on Wireless Communications},
-  year={2023}
-}
-```
 
 ##  Troubleshooting
 
